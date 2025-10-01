@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+         <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+   
+    <style>
+
+    body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background-color: rgb(237, 230, 230);
+    }
+    #box{
+        height: 200px;
+        margin-top: 100px;
+        width: 200px;
+        border-radius: 20px;
+        background-color: rgb(245, 113, 113);
+        transition:  2s ease-in-out 0s;
+    }
+
+    #box:hover{
+        transform: scale(1.4);
+        /* border-radius: 50%; */
+        background-color: rgb(98, 242, 194);
+    }
+
+    .ball{
+        /* mix-blend-mode: multiply; */
+        margin-top: 100px;
+        height: 100px;
+        width: 100px;
+        position: relative;
+        animation: bounce 2s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes bounce {
+        from{
+            top: 0px;
+            left: 0px;
+        }
+        to{
+            top:250px;
+            left: 250px;
+        }
+    }
+    </style>
+   
+</head>
+<body>
+    <h1 style="color: rgb(3, 115, 115);">Transition And Animation In CSS</h1>
+    <h1 class="animate__animated animate__bounce animate__infinite
+    ">An animated element</h1>
+    <div id="box">
+    </div>
+    <img class="ball" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Soccer_ball.svg/2048px-Soccer_ball.svg.png" alt="">
+</body>
+</html>
